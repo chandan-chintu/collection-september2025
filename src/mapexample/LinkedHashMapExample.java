@@ -23,7 +23,7 @@ public class LinkedHashMapExample {
 //add some lines
         map1.remove(111);
         System.out.println("map after removing 111 key is :"+map1);
-
+//dummy lines
         //traversing in map
         System.out.println("traversing inside map");
         for(Map.Entry m1 : map1.entrySet()){

@@ -34,7 +34,7 @@ public class ArrayListExample {
         // search data
         System.out.println("3rd index element in list1 is  :"+list1.get(3));
         System.out.println("1st index element in list1 is  :"+list1.get(1));
-
+//dummy lines
         //size
         System.out.println("list1 size is : "+list1.size());
 //add some lines
