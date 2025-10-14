@@ -7,7 +7,6 @@ import java.util.Map;
 public class LinkedHashMapExample {
     public static void main(String[] args) {
             Map<Integer,String> map1 = new LinkedHashMap<>();
-
             map1.put(107,"Guava");
             map1.put(103,"Mango");
             map1.put(101,"Banana");
@@ -21,7 +20,7 @@ public class LinkedHashMapExample {
             map1.put(102,null);
 
         System.out.println("map1 is : "+map1);
-
+//add some lines
         map1.remove(111);
         System.out.println("map after removing 111 key is :"+map1);
 

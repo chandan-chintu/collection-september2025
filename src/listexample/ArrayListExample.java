@@ -22,9 +22,9 @@ public class ArrayListExample {
         //list1.add(null);
         list1.add(23);
         //list1.add(null);
-
         System.out.println("list1 is : "+list1);
 
+        //add some lines
         // remove data
         list1.remove(3);
         //list1.remove(5);
@@ -37,11 +37,10 @@ public class ArrayListExample {
 
         //size
         System.out.println("list1 size is : "+list1.size());
-
+//add some lines
         // sort
         Collections.sort(list1);
         System.out.println("list1 after sorting is : "+list1);
-
         // traverse
         System.out.println("traversing using foreach loop");
         for(Integer l1 : list1){
